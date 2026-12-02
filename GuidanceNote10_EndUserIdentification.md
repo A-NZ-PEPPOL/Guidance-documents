@@ -68,7 +68,7 @@ Validation*. These are now obsolete.
 
 Policy for End User identification in OpenPeppol can be found in Section
 3.3.1 of the [OpenPeppol Internal
-Regulations](https://openpeppol.atlassian.net/wiki/spaces/AF/pages/2756771841/New+Peppol+Agreements+and+accompanying+documents)
+Regulations](https://peppol.org/documentation/governance-documentation/internal-regulations-for-use-in-the-peppol-network/)
 (IR).
 
 SPs remain responsible for the correctness of all End User (senders and
