@@ -16,11 +16,11 @@ title: "GN10: End User Identification"
 
 | &nbsp;&nbsp;&nbsp; Issue Date &nbsp;&nbsp;&nbsp;  | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |----------------|---------|
-| 10 June 2022   | 1.0     |
+| 21 December 2026   | 2.0     |
 
 | Effective From | Artefacts Impacted         |
 |----------------|----------------------------|
-| December 2022  | Replaces Guidance Notes 4–6 |
+| December 2026  | Replaces Version 1.0 |
 
 ---
 
@@ -28,7 +28,7 @@ title: "GN10: End User Identification"
 
 This guidance note provides instructions on how Service Providers who
 provide Access Point (AP) and Service Metadata Publisher (SMP) services
-in Australia and New Zealand can meet the requirements of End User
+in Australia and New Zealand, can meet the requirements of End User
 Identification in the Peppol environment.
 
 Reliability in the identity of end-users provides confidence and trust
@@ -60,10 +60,6 @@ Providers to strengthen End User identification as the network matures.
 This guidance note should be read in conjunction with *Guidance Note 09
 Peppol Directory*.
 
-This guidance note replaces *Guidance Note 04 Know Your Customer*,
-*Guidance Note 05 ABN Validation* and *Guidance Note 06 NZBN
-Validation*. These are now obsolete.
-
 ## OpenPeppol Internal Regulations 
 
 Policy for End User identification in OpenPeppol can be found in Section
@@ -74,6 +70,8 @@ Regulations](https://peppol.org/documentation/governance-documentation/internal-
 SPs remain responsible for the correctness of all End User (senders and
 receivers) information for the time during which they provide Peppol
 Services to them, directly or indirectly through intermediaries.
+
+Open Peppol also provides the following guidance to assist new Service Providers with End User implementations [OpenPeppol Implementations](https://peppol.org/tools-support/guidance/).
 
 ## Tools
 
@@ -111,7 +109,7 @@ information on the NZBNR include:
   (for validating existing customer lists)
 
 - [NZBN
-  API](https://api.business.govt.nz/api/apis/info?name=NZBN&version=v4&provider=mbiecreator)
+  API](https://www.nzbn.govt.nz/using-the-nzbn/nzbn-services/api/)
 
 - [Further information on NZBN
   services](https://www.nzbn.govt.nz/using-the-nzbn/nzbn-services/) --
@@ -132,7 +130,7 @@ GLN lookup is available on the GS1 website:
 
 ### Requirements for Service Providers
 
-1- Documented End User identification process (**Mandatory**)
+<ins>Documented End User identification process</ins> (**Mandatory**)
 
 Service Providers (SPs) must have a documented process for identifying
 and verifying End User information which includes:
@@ -151,20 +149,16 @@ and verifying End User information which includes:
     same identifier, or where the identifier has been changed in the
     system.
 
-2- End User authorisation (**Mandatory**)
+<ins>End User authorisation</ins> (**Mandatory**)
 
 SPs must ensure they are authorised to grant access to the Peppol
 Network to the End User.
 
-3- Collect and verify End User information
+<ins>Collect and verify End User information</ins>
 
- [*3.3.1 of Internal
- Regulations*](https://openpeppol.atlassian.net/wiki/spaces/AF/pages/2756771841/New+Peppol+Agreements+and+accompanying+documents#B2.-Internal-Regulations-on-the-Use-of-the-Peppol-Network)
+Before obtaining access to the Peppol Network, SPs must collect and verify End User information as follows:
 
- Before providing access to the Peppol Network, SPs must collect and
- verify End User information as follows:
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i.  Legal Identifier (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1.  Legal Identifier (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
@@ -173,15 +167,15 @@ Network to the End User.
 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii. Legal Name (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. Legal Name (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
-| ABN:           | SPs must ensure that the name of the End User matches one of the names (entity name, business name, or trading name[^2]) associated with the entity on the ABR.<br><br>Where there is a mismatch, the End User should be contacted and asked to update their details (with the Service Provider, [ABR](https://mygovid.gov.au/AuthSpa.UI/index.html#login), or both) to ensure the name matches before registering / updating their details in the Peppol Directory. The End User may choose which of their names they want to use in the Peppol Directory.<br><br>Note, minor deviations (e.g. spaces, case, abbreviations etc.) may be accepted at the discretion of the Service Provider. |
+| ABN:           | SPs must ensure that the name of the End User matches one of the names (entity name, business name, or trading name[^2]) associated with the entity on the ABR.<br><br>Where there is a mismatch, the End User should be contacted and asked to update their details (with the Service Provider, [ABR](https://www.abr.gov.au/business-super-funds-charities/updating-or-cancelling-your-abn/update-your-abn-details), or both) to ensure the name matches before registering / updating their details in the Peppol Directory. The End User may choose which of their names they want to use in the Peppol Directory.<br><br>Note, minor deviations (e.g. spaces, case, abbreviations etc.) may be accepted at the discretion of the Service Provider. |
 | NZBN:          | Service Providers must ensure that the name of the End User matches a name (trading name or legal business name) listed on the NZBNR prior to adding a new entry into the Peppol Directory.<br><br>If there is a mismatch, the End User should be contacted and asked to update their details (with the Service Provider, [NZBNR](https://www.nzbn.govt.nz/manage-your-nzbn/), or both) to ensure the name matches before registering / updating their details in the Peppol Directory. The End User may choose which of their names they want to use in the Peppol Directory.<br><br>Note, minor deviations (e.g. spaces, case, minor abbreviations etc.) may be accepted at the discretion of the Service Provider. |
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; iii. Legal address, country, and territory (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3. Legal address, country, and territory (**Mandatory**)
 
   | **Identifier** | **Requirement**                                           |
 |----------------|-----------------------------------------------------------|
@@ -189,44 +183,39 @@ Network to the End User.
 | NZBN:          | Validation of the NZBN via the NZBNR will satisfy this requirement. |
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; iv. Peppol Dataset Type(s) (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4. Peppol Dataset Type(s) (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
 | All            | SPs must ensure that the information on the End User's ability to receive Peppol Dataset Type(s) is collected before the SP registers them with that capability. |
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v. Identifiers (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5. Identifiers (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
 | All            | SPs must ensure the trading name or legal name is known for each Peppol identifier that they provide Peppol services to. |
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; vi. Contact Information (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6. Contact Information (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
 | All            | SPs must ensure that valid client contact details have been collected for the End User, including a confirmed email and phone number. |
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; vii. Proof of Ownership (**Recommended**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 7. Proof of Ownership (**Recommended**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
 | All            | SPs should ensure reasonable efforts have been made to establish that the information has been provided by the entity.<br><br>Possible options include:<br><br> - Information from other authorisation processes or evidence of existing business activity (e.g. ATO, [Cloud Authentication and Authorisation (CAA)](https://softwaredevelopers.ato.gov.au/Cloud_Software_Authentication_and_Authorisation), bank, tax agent, utility bills, rates bills)<br><br> - Communication via the entity's email address<br><br> - Confirmation via telephone number matching details on the entity's official website<br><br> - Confirmation against information from a public register to identify listed office holders of the entity (e.g., ASIC registers in Australia, Companies Register in New Zealand) |
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; viii. Intermediaries (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 8. Intermediaries (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
 | All            | SPs must collect information on any intermediaries used by the End User to access the Peppol Network.<br><br>The SP must ensure that the legal identifier, legal name, and country of these intermediaries is verified. |
 
-4- Re-verify/check End User identification information annually (**Mandatory**)
+<ins>Re-verify/check End User identification information annually</ins> (**Mandatory**)
 
- [*3.3.1 of Internal
- Regulations*](https://openpeppol.atlassian.net/wiki/spaces/AF/pages/2756771841/New+Peppol+Agreements+and+accompanying+documents#B2.-Internal-Regulations-on-the-Use-of-the-Peppol-Network)
-
- SPs must ensure that items under *Collect and verify End User
- information* (requirement 3) are re-verified/checked on an annual
- basis.
+SPs must ensure that items under *Collect and verify End User information* are re-verified/checked on an annual basis.
 
 ---
 
@@ -246,31 +235,26 @@ Network to the End User.
 Whilst most SPs won't be governed by these documents or guidelines, they
 may provide useful information on best practice.
 
-- [Australia -
-  AUSTRAC](https://www.austrac.gov.au/business/how-comply-and-report-guidance-and-resources/customer-identification-and-verification/customer-identification-know-your-customer-kyc)
-  (Customer identification: Know your customer (KYC) for reporting
-  entities under the *Anti-Money Laundering and Counter-Terrorism
-  Financing Act 2006*)
+- [Australia --
+  AUSTRAC](https://www.austrac.gov.au/news-and-media/article/know-your-customer-getting-customer-due-diligence-right)
+  (Customer identification: Know your customer (KYC): getting customer due diligence right
 
 - [Australia -- Australian Taxation
-  Office](https://www.ato.gov.au/Tax-professionals/Your-practice/Tax-and-BAS-agents/Strengthening-client-verification-guidelines/)
-  (Strengthening client verification guidelines for tax professionals)
+  Office](https://www.ato.gov.au/tax-and-super-professionals/for-tax-professionals/your-practice/tax-and-bas-agents/agent-client-verification-methods)
+  (Agent client verification methods)
 
 - [Australia -- Tax Practitioners
   Board](https://www.tpb.gov.au/tpb-practice-note-tpbpn-52022-proof-identity-requirements-client-verification)
-  (Proof of identity requirements for client verification for tax
-  practitioners)
+  (Proof of identity requirements for client verification for tax practitioners)
 
 - [New Zealand -- Financial Markets
-  Authority](https://www.fma.govt.nz/compliance/guidance-library/identity-verification-code-of-practice/)
+  Authority](https://www.fma.govt.nz/news/all-releases/media-releases/identity-verification-code-of-practice/)
   (Identity Verification Code of Practice for reporting entities under
-  the New Zealand *Anti-*Money *Laundering and Countering Financing of
-  Terrorism Act 2009*)
+  the New Zealand *Anti-Money Laundering and Countering Financing of Terrorism Act 2009*)
 
 - [New Zealand -- Department of Internal
   Affairs](https://www.dia.govt.nz/AML-CFT-Information-for-Accountants)
-  (Guideline for accountants for complying with the *Anti-Money
-  Laundering and Countering Financing of Terrorism Act 2009*)
+  (Guideline for accountants for complying with the *Anti-Money Laundering and Countering Financing of Terrorism Act 2009*)
 
 ---
 
@@ -279,6 +263,7 @@ may provide useful information on best practice.
 | Version | Date          | Change                  |
 |---------|---------------|--------------------------|
 | 1.0     | 10 June 2022  | Initial published version |
+| 2.0     | 21 December 2026 | Second published version |
 
 ---
 
