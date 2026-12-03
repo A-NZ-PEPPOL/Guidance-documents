@@ -268,7 +268,7 @@ may provide useful information on best practice.
 ---
 
 [^1]: [An Introduction to the Global Location Number (GLN)
-    (gs1us.org)](https://www.gs1us.org/DesktopModules/Bring2mind/DMX/Download.aspx?Command=Core_Download&EntryId=158&language=en-US&PortalId=0&TabId=134)
+    (gs1us.org)](https://documents.gs1us.org/adobe/assets/deliver/urn:aaid:aem:6da772bc-cb0a-4c32-80d0-7b2b4c78bfdc/An-Introduction-to-Global-Location-Number-GLN.pdf)
 
 [^2]: Note: From 1 November 2023, ABN Lookup will [not display trading
     names](https://abr.business.gov.au/FAQ/Names) and will only display
