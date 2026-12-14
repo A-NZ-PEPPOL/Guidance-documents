@@ -184,6 +184,7 @@ identifier is no longer 'active' or 'registered') from the Peppol Directory with
 
 | Version | Date         | Change Description   |
 |---------|--------------|----------------------|
+| 1.0     | 1 April 2022 | First publication |
 | 2.0     | 21 December 2026 | Second publication    |
 
 [^1]: [An Introduction to the Global Location Number (GLN)
