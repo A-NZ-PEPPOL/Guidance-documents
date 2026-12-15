@@ -16,353 +16,81 @@ layout: default
 
 | Issue Date | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |------------------|---------|
-| 15 November 2019 | 1.0     |
+| 21 December 2026 | 2.0     |
 
 | &nbsp;&nbsp; Effective From &nbsp;&nbsp;  | Artefacts Impacted |
 |------------------|---------------------|
-| November 2019    | Annex 5             |
+| December 2026    | NIL             |
 
 ---
 
 ## Introduction 
 
-The European PEPPOL framework has been formally adopted by both the New
-Zealand and Australian governments for e-Invoicing. The framework will
-provide businesses with the opportunity to fully digitise the invoicing
-process allowing them to pay invoices faster, reduce incidents of fraud
-and refuse costs associated with invoice handling.
+The [OpenPeppol Interoperabiity Framework](https://peppol.org/documentation/governance-documentation/) has been formally adopted by both the Australian and New Zealand governments for eInvoicing. The framework will provide businesses with the opportunity to fully digitise the invoicing process, allowing them to pay invoices faster, improve efficiency, reduce incidents of fraud and refuse costs associated with invoice handling.
 
-While several mitigations are inherent in the OpenPEPPOL framework, an
-analysis of the threat landscape has identified additional controls
-required to respond to a number of risks rated as high. These risks can
-be summarised in the threat statement below.
+This guidance note should be read in conjunction with *Guidance Note 10 End User Identification*. 
 
-*An external threat actor or insider motivated by financial profit, a
-desire to cause business disruption, state sponsored or industrial
-espionage, accesses an element of the e-Invoicing process. They then
-modify or collect business and invoice data as it is being processed,
-stored or transmitted by the systems involved in e-Invoicing. This
-results in financial losses for the affected businesses, attention from
-the media, a loss of stakeholder confidence in the e-Invoicing process
-and poor uptake of e-Invoicing by businesses due to the perceived
+## Background 
+
+Analysis of the threat landscape has identified additional assessment of controls in place, are required to respond and mitigate a number of risks rated as high. These risks can be summarised in the threat statement below.
+
+*An external threat actor or insider motivated by financial profit, a desire to cause business disruption, state sponsored or industrial espionage, accesses an element of the eInvoicing process. They then modify or collect business and invoice data as it is being processed, stored or transmitted by the systems involved in eInvoicing. This results in financial losses for the affected businesses, attention from the media, a loss of stakeholder confidence in the eInvoicing process and poor uptake of eInvoicing by businesses due to the perceived
 risks.*
 
 ---
 
-## Scope
+### OpenPeppol Internal Regulations – Security Policy 
 
-The A-NZ Information Security Program applies to all e-Invoicing service
-providers, that provide (or are seeking to provide) Access Point and/or
-Service Metadata Publisher services.
+Section 6 of the OpenPeppol [Internal Regulations](https://openpeppol.atlassian.net/wiki/spaces/AF/pages/3963191334/Internal+Regulations) requires that Service Providers (SPs) submit up to date and accurate security information to ensure they meet OpenPeppol's minimum security requirements.  
 
-Large organisations with diverse service/product offerings, may limit
-the scope of the information security program to relevant policies,
-procedures and systems of the business unit responsible for the
-e-Invoicing Access Point / Service Metadata Publisher service.
+It was created to protect the confidentiality, integrity, and availability of the data and transactions processed through the Peppol network, and to ensure that the trust on which the network operates is supported by a consistent, independently verified security baseline across all participants. 
 
----
+Under this policy, the security requirements applicable to all Peppol Certified SPs are: 
+- ISO/IEC 27001 certification requirement (mandated by 1 October 2027) 
+- Risk management 
+- Third-party and supply chain security 
+- Incident management 
+- Business continuity 
+- Access control and identity management, and 
+- Privileged access management.
 
-## Objectives 
-
-The Information Security is a collective obligation of the PEPPOL
-Service Providers and the A-NZ PEPPOL Authorities.
-
-This Information security guidance has below collective objectives
-
-- Increased trust and assurance
-
-- Reduce Security related incidents
-
-- Less or no reputational damage
-
-- Apply PEPPOL regulatory compliance
+OpenPeppol provides further guidance on the [OpenPeppol ISO/IEC 27001 Implementation Plan](https://openpeppol.atlassian.net/wiki/spaces/Security/pages/5232230408/ISO+IEC+27001+Implementation+plan) to meet the mandatory requirements, milestones and non-compliance timeframes. 
 
 ---
 
-## Key Requirements
+### Requirements for Service Providers 
 
-Section 2.1 of the Annex 5 within the Transport Infrastructure
-Agreement, requires *PEPPOL SMP and AP Providers must comply with any
-security requirements defined by the PEPPOL Authority. PEPPOL SMP and AP
-Providers will be required to provide evidence of compliance against the
-requirements for accreditation and demonstrate their continued
-compliance to maintain their accreditation.*
+Section 9 of the [Service Provider Agreement](https://peppol.org/documentation/governance-documentation/service-provider-agreement/), outlines the roles and responsibilities of SPs acting on behalf of their End Users connected to the Peppol network. 
 
-The below table describes the information security requirements required
-by e-Invoicing Service Providers.
+Section 9.4.5 states that an SP who provides Access Point (AP) and Service Metadata Publisher (SMP) services must provide support services to the End Users it services for reporting security incidents or breaches, including contact information, such as an e-mail address and telephone number, that can be used for reporting and incident management. 
 
-| **Requirement** | **Detail** |
-|-----------------|------------|
-| Self-certification or independent certification against either ISO/IEC 27001 or ASD ISM/NZ ISM | Potential service providers **should** consider the applicability of all controls within the standard, however the assessment **must** include suitable evidence for the following controls:<br>• Encryption key management<br>• Network segregation<br>• Audit logging<br>• Patch and vulnerability management program<br>• Information security awareness, education and training<br>• Physical and environmental security<br>• Operational procedures and responsibility<br>• System acquisition, development and maintenance – including secure coding practices<br>• System access control<br>• Personnel security<br>• Backup |
-| Encryption at rest | Business documents when stored are encrypted at rest. Encryption may be at the disk, container, application or database level. Encryption at rest should follow [[Australian Government Information Security Manual (ISM) approved cryptographic algorithms and protocols](https://www.cyber.gov.au/ism) / [New Zealand Government ISM cryptographic algorithm and protocols](https://nzism.gcsb.govt.nz/).] |
-| Security monitoring practices | Security monitoring must be in place – including denial of service mitigations. For example:<br>• network / infrastructure layer;<br>• application layer;<br>• transaction (data) layer. |
-| (Access Points only) Encryption in transit for all e-Invoicing information (business documents) sent and received by an Access Point | Business documents are encrypted in transit utilising TLS 1.2 or higher or another [[Australian Government Information Security Manual (ISM) approved cryptographic algorithm and protocols](https://www.cyber.gov.au/ism) / [New Zealand Government ISM cryptographic algorithm and protocols](https://www.nzism.gcsb.govt.nz/).] |
-| (Access Points only) Multifactor authentication | End users that directly interact with a PEPPOL AP must utilise multi-factor authentication. |
+Section 17 ensures that SPs are considering both confidentiality and data protection within all technical and organisational implementations, to ensure an appropriate level of security is applied across all data exchanges. 
 
----
+SPs that fail to meet the confidentiality or security requirements may have their agreement terminated under section 22.  
 
-## Further Guidance
+--- 
 
-### Self-certification or independent certification against either ISO/IEC 27001 or ASD ISM/NZ ISM
+### Specific Requirements 
 
-### Self-certification
+SPs that provide AP and SMP services in Australia and New Zealand, are required to meet minimum and local security requirements. This is defined in the Australia and New Zealand [Peppol Authority Specific Requirements](https://peppol.org/documentation/governance-documentation/peppol-authority-specific-requirements/). 
 
-The self-certification requirement seeks to provide the PEPPOL Authority
-with a level of assurance that Service Providers have robust security
-practices in place. This is done by way of self-certifying against one
-of the below standards:
+--- 
 
-- ISO/IEC 27001
+### Guidance for Accreditation 
 
-- ASD ISM / NZ ISM
+## Key Requirements 
 
-The scope of certification **should** cover relevant organisational
-policies, procedures and data repositories that hold or manage PEPPOL
-BIS information.
+SPs will be required to provide details and evidence of security compliance against the local requirements for accreditation with OpenPeppol, and demonstrate their continued compliance to maintain their accreditation via an annual review. 
 
-A-NZ PEPPOL Authorities do not expect Service Providers to be fully
-compliant with the complete range of controls of your chosen standard.
-The controls that Service Providers should be compliant with will be
-dependent on operating model and the architecture of solution. We also
-acknowledge there may be areas where Service Providers are unable to
-demonstrate compliance with particular controls. In these scenarios
-Service Provider will be required to offer supporting commentary to
-substantiate the non-compliance or the manner / timeframe in which
-Service Provider expect to address the gap.
+The below table describes the information security requirements required by eInvoicing Service Providers.
 
-Where Service Providers deem a control not applicable a short
-description should be provided as rational behind the inapplicability.
-
-Service Provider’s self-certification **should** be reviewed at
-prescribed intervals or when significant changes occur within the
-environment. For the purpose of meeting the requirement for
-self-certification, Service Provider must review self-certification
-annually and resubmit an updated version every 2 years. Where Service
-Provider have had a significant change in environment which affects the
-controls that have addressed as part of self-certification, Service
-Providers are required to submit a revised version to the PEPPOL
-Authority as soon as possible.
-
-The A-NZ PEPPOL Authority is unable to prescribe which of the above
-methods Service Providers **should** use. The choice of what standard to
-self-certify against should be made on the basis of suitability to
-Service Provider Solution.
-
-Service Providers are able to request to use an alternative security
-standard if Service Provider believes it would be more suitable for your
-circumstances. These requests will be assessed on a case-by-case basis.
-
-### Evidence required for Self-Certification
-
-Completed documentation demonstrating your conformance with the
-requirements (full control suite) of one of the approved security
-standards including comments on why certain controls may or may not be
-applicable to Service Provider and how controls that do apply are
-addressed by Service Provider
-
-### Independent Certification
-
-The independent certification requirement seeks to provide the A-NZ
-PEPPOL Authority with a level of assurance that Service Providers have
-robust security practices in place.
-
-This is done by way of attaining independent certification against one
-of the below standards:
-
-- ISO/IEC 27001
-
-- ASD ISM / NZ ISM
-
-The scope of independent certification should cover Service Provider
-information security practices and below mentioned areas
-
-- Risk Management
-
-- Auditing and Logging
-
-- Monitoring & Reporting
-
-- Vendor Management
-
-Large organisations with diverse service / product offerings, may limit
-the scope of the certification to relevant policies, procedures and
-systems of the business unit responsible for the primary products or
-services which hold or transact e-Invoicing related information.
-
-We don’t expect Service Provider to be fully compliant with the complete
-range of controls. The controls that Service Providers **should** be
-compliant will be dependent on operating model and the architecture of
-the Solution. We also acknowledge there may be areas where Service
-Providers are unable to demonstrate compliance with particular controls.
-In these scenarios Service Provider will be required to offer supporting
-commentary to substantiate the non-compliance or the manner / timeframe
-in which you expect to address the address the gap.
-
-Where Service Providers deem a control not applicable this should be
-addressed in the statement of applicability.
-
-Service Provider independent certification **should** be reviewed at
-prescribed intervals or when significant changes occur within your
-environment. For the purpose of meeting the PEPPOL framework requirement
-for independent certification, Service Provider must maintain
-independent certification on going. This evidence needs to be supplied
-to the PEPPOL Authority. Where you have had a significant change in your
-environment which affects the controls you have addressed as part of
-your independent certification, Service Provider **must** submit a
-revised version to the PEPPOL Authority as soon as possible.
-
-The A-NZ PEPPOL Authority is unable to prescribe which of the above
-methods Service Providers **should** use or provide links to them. The
-choice of standard to complete independent certification should be made
-on the basis of suitability to Service Provider.
-
-### Evidence required
-
-- Completed documentation demonstrating your conformance with the requirements (full control suite) of one of the approved security standards outlined above.
-
-- Statement of Applicability
-
-- Letter of Compliance
-
-- Copy of certificate upon completion of independent certification
-
-### Encryption at rest
-
-This requirement seeks to protect e-Invoicing related information from unauthorised access.
-
-You can chose to apply encryption at the disk, container, application or database level. Encryption at rest should follow the relevant cryptographic controls outlined in the [ASD ISM](https://www.cyber.gov.au/ism) or [NZ
-ISM](https://www.gcsb.govt.nz/publications/the-nz-information-security-manual/).
-
-### Evidence required
-
-- Screenshot showing encryption enabled at the database or disk level with the type of encryption at rest being used
-
-- When using ‘out of the box’ encryption a licensing agreement or
-  screenshot showing ‘out of the box’ encryption at rest enabled
-
-- If using the infrastructure of a cloud provider to encrypt data at
-  rest, an invoice or contract agreement could be provided or screenshot
-  from within the cloud environment showing encryption enabled.
-
-Where encryption at rest is not viable, evidence must be provided of a
-full range of data protection controls.
-
-These **must** include:
-
-- User/system (service account) access control (including authentication and authorisation) and active logging and monitoring protocols
-
-- Intrusion Detection System/Intrusion Prevention System
-
-- Internal employee screening or vetting
-
-- Isolation of/and handling procedures for sensitive data (ie invoice data) including restrictions such as ‘need to know’ principles.
-
-### Security monitoring practices
-
-This requirement seeks to detect and respond to cyber-attacks, channel
-misuse and business threats. Monitoring is a joint responsibility
-between the A-NZ PEPPOL Authority and Service Provider. Service
-Providers need to be able to demonstrate that they scan their
-environment for threats and take appropriate action when they detect
-anomalies.
-
-### Evidence required
-
-Network / infrastructure layer - relevant combinations of:
-
-- screen shots of an intrusion detection system or firewall that generates alerts. If a service provider uses a third party a screenshot from within the solution showing the monitoring capabilities, dashboard etc.
-
-- photos of your Security information and event management dashboard
-
-- If leveraging off a cloud provider you can provide either an invoice or screenshot from within the environment showing the type of monitoring captured.
-
-Application layer – relevant combinations of:
-
-- screen shots of the function page in the application, and
-
-- reports from the backend system.
-
-Transaction (data) layer – relevant combinations of:
-
-- reports from the backend system
-
-- Screenshots of an anomaly detection system.
-
-### Encryption in transit for all e-Invoicing information (business documents) sent and received by an Access Point
-
-This requirement seeks to protect the confidentiality and integrity of information in transit.
-
-You will need to provide evidence that you use an approved cryptographic
-protocol (for example, TLS 1.2) and algorithm to encrypt data in transit
-as per [AUS](https://www.cyber.gov.au/ism) or
-[NZ](https://www.gcsb.govt.nz/publications/the-nz-information-security-manual/)
-Information security Manual.
-
-**Evidence required**
-
-Screenshot of one or more of the below:
-
-- SSL certificates
-
-- Showing HTTPS protocol being enforced
-
-- Call to API
-
-- TLS handshake protocol being enforced.
-
-### Multifactor authentication
-
-This requirement seeks to minimise the opportunity for unauthorised
-users to client related information.
-
-Multi-factor authentication (MFA) is defined as a method of
-authentication that uses two or more authentication factors from
-different categories, to authenticate a single claimant to a single
-authentication verifier.
-
-The authentication factors can be categorised as:
-
-- Something you know, such as a password or a response to a security
-  question
-
-- Something you have, such as a one-time pin, SMS message, smartcard, or
-  software certificate
-
-- Something you are, such as biometric data, like a fingerprint or
-  user’s voice
-
-Further information on each method can be found at [ACSC Protect:
-Multi-factor authentication
-(PDF)](https://acsc.gov.au/publications/protect/Multi_Factor_Authentication.pdf)
-
-For access point controlled products or services the following
-circumstance is an example of when MFA is ***not mandatory*** but is
-highly recommended (note: this is not an exhaustive list).
-
-Note
-
-- AP employees are those staff (including contractors) working for or on
-  behalf of the AP.
-
-- Tokens or temporary credential should be isolated to an individual
-  device and expire once used. Any token or temporary credential should
-  expire within 24 hours.
-
-- APs that have not implemented MFA, should consider implementing good
-  passphrase practices including single factor authentication controls,
-  account lockouts, resetting passphrases, session and screen locking as
-  described in the [ASD ISM](https://www.cyber.gov.au/ism) or [NZ
-  ISM](https://www.gcsb.govt.nz/publications/the-nz-information-security-manual/).
-
-- A privileged user is defined as a user who can alter or circumvent a
-  system’s security measures – this may include the capability to modify
-  system configurations, account privileges, audit logs, data files or
-  applications.
-
-**Evidence required**
-
-User manual, user description or instruction paired with screen shots of
-the user interface.
+| **Requirement** | **Detail** | **Evidence**
+|-----------------|------------|------------|
+| **Independent certification against ISO/IEC 27001** | Prospective SPs **should** consider the applicability of all controls within the standard, however the assessment **must** include suitable evidence for the following controls: <br>• Encryption key management<br>• Network segregation<br>• Audit logging<br>• Patch and vulnerability management program<br>• Information security awareness, education and training<br>• Physical and environmental security<br>• Operational procedures and responsibility<br>• System acquisition, development and maintenance – including secure coding practices<br>• System access control<br>• Personnel security<br>• Backup | Completed documentation demonstrating your conformance with the requirements (full control suite):<br>•Copy of certificate upon completion of independent certification <br>•Letter of Compliance Letter of Engagement. | 
+| **Encryption at rest** | Business documents when stored are encrypted at rest. Encrypting data at rest can be full-disk, container, and application or database level encryption techniques. Encryption at rest should follow [Australian Government Information Security Manual (ISM) approved cryptographic algorithms and protocols](https://www.cyber.gov.au/ism) / [New Zealand Government Information Security Manual (ISM) cryptographic algorithm and protocols](https://nzism.gcsb.govt.nz/) | <br>•Screenshot showing encryption enabled at the database or disk level with the type of encryption at rest being used. <br>• When using ‘out of the box’ encryption a licensing agreement or screenshot showing ‘out of the box’ encryption at rest enabled. <br>•If using the infrastructure of a cloud provider to encrypt data at rest, an invoice or contract agreement could be provided or screenshot from within the cloud environment showing encryption enabled.<br>• Also, provide an encryption key management policy (including details such as generation, distribution, storage, access, renewal, revocation, rotation, complexity of key, recovery). Where encryption at rest is not viable, evidence must be provided of a full range of data protection controls. These examples must include: <br>•Screenshots that show entity or product name. <br>•User/system (service account) access control (including authentication and authorisation) and active logging and monitoring protocols. <br>•Intrusion Detection System/Intrusion Prevention System. <br>•Internal employee screening or vetting. <br>•Isolation of/and handling procedures for sensitive data including restrictions such as ‘need to know’ principles. | 
+| **Security monitoring practices** | Security monitoring must be in place to detect and respond to cyber-attacks, channel or eDelivery network misuse and business threats, and include denial of service mitigations | Provide an Incident Response or Incident Management Plan - including details such as what actions will be taken where anomalies are detected, with the aim being to safeguard business continuity, assign accountability, and ensure rapid threat mitigation. This can be in the format of an incident response Checklist. <br><ins>Network / Infrastructure layer</ins> – relevant combinations of the below:<br>•Screen shots (product page, the management console page).<br>•Product purchase/ownership doco (e.g. receipts, front page of a contract of product/support/service).<br>•Configuration files.<br>•Photos of the product.<br>•Photos of SOC/SIEM centre (using the products).<br><ins>Application layer</ins> – relevant combination of the below. <br>•Screen shots of the function page in the application.<br>•Reports from the backend system: <br><ins>Transaction (data) layer</ins>:<br>•Reports from the backend system. | 
+| **Encryption in transit (Access Points only)** | Business documents are encrypted in transit utilising TLS 1.2 or higher or another [Australian Government (ISM) approved cryptographic algorithm and protocols](https://www.cyber.gov.au/ism) / [New Zealand Government ISM cryptographic algorithm and protocols](https://www.nzism.gcsb.govt.nz/). | When directly connected, provide a screenshot of one of the below: <br>•SSL certificates <br>•Showing HTTPS protocol being enforced <br>•Call to API <br>•TLS handshake protocol being enforced. | 
+| **Multifactor authentication (Access Points only)** | Required for all internal users, including **privileged** administration permissions (system/ database level), and external users that directly interact with a Peppol AP. Privileged user role as defined by the [Australian Government (ISM)](https://www.cyber.gov.au/ism) /[New Zealand Government ISM](https://nzism.gcsb.govt.nz/) | Combination of two of the below factors: <br>•Something you know <br>•Something you have <br>•Something you are.| 
 
 ---
 
@@ -371,3 +99,4 @@ the user interface.
 | **Version** | **Date**         | **Change**                |
 |-------------|------------------|---------------------------|
 | 1.0         | 15 November 2019 | Initial published version |
+| 2.0         | 21 December 2026 | Second published version |
