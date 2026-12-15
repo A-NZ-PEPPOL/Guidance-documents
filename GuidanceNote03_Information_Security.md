@@ -9,7 +9,7 @@ layout: default
 
 # A-NZ PEPPOL FRAMEWORK GUIDANCE NOTE
 
-# A-NZ Information Security Guidance for e-Invoicing Service Providers  
+# A-NZ Information Security Guidance for eInvoicing Service Providers  
 **Guidance Note 03**
 
 📄 Copy available for download [here](https://raw.githubusercontent.com/A-NZ-PEPPOL/Guidance-documents/master/pdf/GN03_A-NZ%20Information%20Security%20Guidance%20for%20e-Invoicing%20Service%20Providers.pdf)
