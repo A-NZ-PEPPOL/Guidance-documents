@@ -15,7 +15,7 @@ title: "GN09: Peppol Directory"
 
 |&nbsp;&nbsp;&nbsp; Issue Date &nbsp;&nbsp;&nbsp;   | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|
 |----------------|---------|
-| 21 December 2026   | 2.0     |
+| 21 December 2026   | 1.1     |
 
 | Effective From | Artefacts Impacted |
 |----------------|--------------------|
@@ -31,29 +31,19 @@ directly impacts its usefulness for this purpose.
 
 Service Providers (SPs) are responsible for keeping this information accurate and up to date.
 
-This guidance should be read in conjunction with *Guidance Note 10 End User Identification*.
-
-Open Peppol also provides further guidance on the function of the [Peppol Directory](https://peppol.org/tools-support/peppol-directory//).
+This guidance note should be read in conjunction with [*Guidance Note 10 End User Identification*](https://a-nz-peppol.github.io/Guidance-documents/GuidanceNote10_EndUserIdentification.html).
 
 ---
 
 ### Background
 
-Analysis of Australian and New Zealand entries in the Peppol Directory, has found data quality issues including invalid identifiers, cancelled identifiers, missing fields, and entries that do not correspond with central registries. 
-
-This undermines confidence in, and reduces the reliability and usefulness of, the Peppol Directory.
-
-Therefore, guidance has been developed to support the accuracy of Australian and New Zealand data in the Peppol Directory. 
+Analysis of Australian and New Zealand entries in the Peppol Directory, has found data quality issues including invalid identifiers, cancelled identifiers, missing fields, and entries that do not correspond with central registries. This undermines confidence in, and reduces the reliability and usefulness of, the Peppol Directory. Therefore, guidance has been developed to support the accuracy of Australian and New Zealand data in the Peppol Directory. 
 
 ---
 
 ### Requirement to register End Users in the Peppol Directory
 
-Section 7.4.4 of the OpenPeppol [Internal Regulations](https://openpeppol.atlassian.net/wiki/spaces/AF/pages/3963191334/Internal+Regulations) states that a Peppol Authority may make the use of the Peppol Directory mandatory for End Users, which are legally based within its territorial jurisdiction.
-
-In Australia and New Zealand, SPs are required to register and maintain the receiving capability of End Users in the Peppol Directory. This is
-defined in Australia's and New Zealand's [Peppol Authority Specific
-Requirements](https://peppol.org/documentation/governance-documentation/peppol-authority-specific-requirements/).
+In Australia and New Zealand, SPs are encouraged to register and maintain the receiving capability of End Users in the Peppol Directory. 
 
 ---
 
@@ -61,8 +51,7 @@ Requirements](https://peppol.org/documentation/governance-documentation/peppol-a
 
 Section 4.8 of the OpenPeppol [Internal
 Regulations](https://openpeppol.atlassian.net/wiki/spaces/AF/pages/3963191334/Internal+Regulations)
-requires the Service Provider to submit up to date and accurate information to the SMP(s) in which their End Users' endpoints are
-listed.
+requires the Service Provider to submit up to date and accurate information to the SMP(s) in which their End Users' endpoints are listed.
 
 It also requires that a Service Provider who provides Peppol Addressing and Lookup Services is responsible for:
 - Maintaining the End User's information
@@ -134,11 +123,11 @@ GLN lookup is available on the GS1 website:
 
 ### Requirements for Service Providers
 
-<ins>End User Authorisation</ins> **(Mandatory)**
+<ins>1- End User Authorisation</ins> **(Mandatory)**
 
 SPs must ensure they are authorised to publish the End User in the Peppol Directory.
 
-<ins>Registrations and updates</ins> (**Mandatory**)
+<ins>2- Registrations and updates</ins> (**Mandatory**)
 
 SPs must ensure the accuracy and completeness of End User information in the Peppol Directory:
 
@@ -156,15 +145,15 @@ SPs must ensure the accuracy and completeness of End User information in the Pep
 
 <!-- -->
 
-<ins>Re-validate/check End User identification information annually</ins> (**Mandatory**)
+<ins>3- Periodic checking</ins> (**Mandatory**)
 
 SPs must ensure that items under *Collect and verify End User information* found in Section 3.3.1 of the OpenPeppol [Internal Regulations](https://openpeppol.atlassian.net/wiki/spaces/AF/pages/3963191334/Internal+Regulations) are re-validated/checked on an annual basis.
 
-<ins>Updating inaccurate entries</ins> (**Mandatory**)
+<ins>4- Updating inaccurate entries</ins> (**Mandatory**)
 
 SPs must update End User details which are not accurate within 30 days of identifying the error/inaccuracy.
 
-<ins>Removal of invalid entries</ins> (**Mandatory**)
+<ins>5- Removal of invalid entries</ins> (**Mandatory**)
 
 SPs must remove any entries which they have published which no longer valid (e.g. where the identifier is invalid or where the End User's
 identifier is no longer 'active' or 'registered') from the Peppol Directory within 30 days of identifying the invalid entry.
@@ -185,7 +174,7 @@ identifier is no longer 'active' or 'registered') from the Peppol Directory with
 | Version | Date         | Change Description   |
 |---------|--------------|----------------------|
 | 1.0     | 1 April 2022 | Initial published version |
-| 2.0     | 21 December 2026 | Second published version |
+| 1.1     | 21 December 2026 | Updated links and removed reference to PASR |
 
 [^1]: [An Introduction to the Global Location Number (GLN)
     (gs1us.org)](https://documents.gs1us.org/adobe/assets/deliver/urn:aaid:aem:6da772bc-cb0a-4c32-80d0-7b2b4c78bfdc/An-Introduction-to-Global-Location-Number-GLN.pdf)
