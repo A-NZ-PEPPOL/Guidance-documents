@@ -16,11 +16,11 @@ title: "GN10: End User Identification"
 
 | &nbsp;&nbsp;&nbsp; Issue Date &nbsp;&nbsp;&nbsp;  | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Version &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |----------------|---------|
-| 21 December 2026   | 2.0     |
+| 21 December 2026   | 1.1     |
 
 | Effective From | Artefacts Impacted         |
 |----------------|----------------------------|
-| December 2026  | Replaces Version 1.0 |
+| December 2026  | NIL |
 
 ---
 
@@ -57,8 +57,7 @@ The requirements in this document create a baseline level of validation.
 A-NZ Peppol Authorities have been, and continue to, work with Service
 Providers to strengthen End User identification as the network matures.
 
-This guidance note should be read in conjunction with *Guidance Note 09
-Peppol Directory*.
+This guidance note should be read in conjunction with [*Guidance Note 09 Peppol Directory*](https://a-nz-peppol.github.io/Guidance-documents/GuidanceNote09_PeppolDirectory.html).
 
 ## OpenPeppol Internal Regulations 
 
@@ -70,8 +69,6 @@ Regulations](https://peppol.org/documentation/governance-documentation/internal-
 SPs remain responsible for the correctness of all End User (senders and
 receivers) information for the time during which they provide Peppol
 Services to them, directly or indirectly through intermediaries.
-
-Open Peppol also provides the following guidance to assist new Service Providers with End User implementations [OpenPeppol Implementations](https://peppol.org/tools-support/guidance/).
 
 ## Tools
 
@@ -130,7 +127,7 @@ GLN lookup is available on the GS1 website:
 
 ### Requirements for Service Providers
 
-<ins>Documented End User identification process</ins> (**Mandatory**)
+<ins>1- Documented End User identification process</ins> (**Mandatory**)
 
 Service Providers (SPs) must have a documented process for identifying
 and verifying End User information which includes:
@@ -149,16 +146,16 @@ and verifying End User information which includes:
     same identifier, or where the identifier has been changed in the
     system.
 
-<ins>End User authorisation</ins> (**Mandatory**)
+<ins>2- End User authorisation</ins> (**Mandatory**)
 
 SPs must ensure they are authorised to grant access to the Peppol
 Network to the End User.
 
-<ins>Collect and verify End User information</ins>
+<ins>3- Collect and verify End User information</ins>
 
 Before obtaining access to the Peppol Network, SPs must collect and verify End User information as follows:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1.  Legal Identifier (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i.  Legal Identifier (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
@@ -167,7 +164,7 @@ Before obtaining access to the Peppol Network, SPs must collect and verify End U
 
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. Legal Name (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ii. Legal Name (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
@@ -175,7 +172,7 @@ Before obtaining access to the Peppol Network, SPs must collect and verify End U
 | NZBN:          | Service Providers must ensure that the name of the End User matches a name (trading name or legal business name) listed on the NZBNR prior to adding a new entry into the Peppol Directory.<br><br>If there is a mismatch, the End User should be contacted and asked to update their details (with the Service Provider, [NZBNR](https://www.nzbn.govt.nz/manage-your-nzbn/), or both) to ensure the name matches before registering / updating their details in the Peppol Directory. The End User may choose which of their names they want to use in the Peppol Directory.<br><br>Note, minor deviations (e.g. spaces, case, minor abbreviations etc.) may be accepted at the discretion of the Service Provider. |
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3. Legal address, country, and territory (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; iii. Legal address, country, and territory (**Mandatory**)
 
   | **Identifier** | **Requirement**                                           |
 |----------------|-----------------------------------------------------------|
@@ -183,37 +180,37 @@ Before obtaining access to the Peppol Network, SPs must collect and verify End U
 | NZBN:          | Validation of the NZBN via the NZBNR will satisfy this requirement. |
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4. Peppol Dataset Type(s) (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; iv. Peppol Dataset Type(s) (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
 | All            | SPs must ensure that the information on the End User's ability to receive Peppol Dataset Type(s) is collected before the SP registers them with that capability. |
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5. Identifiers (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; v. Identifiers (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
 | All            | SPs must ensure the trading name or legal name is known for each Peppol identifier that they provide Peppol services to. |
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6. Contact Information (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; vi. Contact Information (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
 | All            | SPs must ensure that valid client contact details have been collected for the End User, including a confirmed email and phone number. |
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 7. Proof of Ownership (**Recommended**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; vii. Proof of Ownership (**Recommended**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
 | All            | SPs should ensure reasonable efforts have been made to establish that the information has been provided by the entity.<br><br>Possible options include:<br><br> - Information from other authorisation processes or evidence of existing business activity (e.g. ATO, [Cloud Authentication and Authorisation (CAA)](https://softwaredevelopers.ato.gov.au/Cloud_Software_Authentication_and_Authorisation), bank, tax agent, utility bills, rates bills)<br><br> - Communication via the entity's email address<br><br> - Confirmation via telephone number matching details on the entity's official website<br><br> - Confirmation against information from a public register to identify listed office holders of the entity (e.g., ASIC registers in Australia, Companies Register in New Zealand) |
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 8. Intermediaries (**Mandatory**)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; viii. Intermediaries (**Mandatory**)
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
 | All            | SPs must collect information on any intermediaries used by the End User to access the Peppol Network.<br><br>The SP must ensure that the legal identifier, legal name, and country of these intermediaries is verified. |
 
-<ins>Re-verify/check End User identification information annually</ins> (**Mandatory**)
+<ins>4- Re-verify/check End User identification information annually</ins> (**Mandatory**)
 
 SPs must ensure that items under *Collect and verify End User information* are re-verified/checked on an annual basis.
 
@@ -263,7 +260,7 @@ may provide useful information on best practice.
 | Version | Date          | Change                  |
 |---------|---------------|--------------------------|
 | 1.0     | 10 June 2022  | Initial published version |
-| 2.0     | 21 December 2026 | Second published version |
+| 1.1     | 21 December 2026 | Updated links and removed reference to earlier phased out guidance notes |
 
 ---
 
