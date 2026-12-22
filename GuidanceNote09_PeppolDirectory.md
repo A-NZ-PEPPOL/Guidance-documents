@@ -43,7 +43,7 @@ Analysis of Australian and New Zealand entries in the Peppol Directory, has foun
 
 ### Requirement to register End Users in the Peppol Directory
 
-In Australia and New Zealand, SPs are encouraged to register and maintain the receiving capability of End Users in the Peppol Directory. 
+In Australia and New Zealand SPs are required to register and maintain the receiving capability of End Users in the Peppol Directory. 
 
 ---
 
@@ -66,11 +66,11 @@ It also requires that a Service Provider who provides Peppol Addressing and Look
 
 ### Australian Business Register 
 
-The Australia Business Number (ABN) and the End User's name and other
+The Australian Business Number (ABN) and the End User's name and other
 associated registration details are available on the Australian Business
 Register (ABR).
 
-There are tools available to check and validate details against the ABR
+Tools available to check and validate details against the ABR
 include:
 
 - [ABN Lookup Web
@@ -155,17 +155,8 @@ SPs must update End User details which are not accurate within 30 days of identi
 
 <ins>5- Removal of invalid entries</ins> (**Mandatory**)
 
-SPs must remove any entries which they have published which no longer valid (e.g. where the identifier is invalid or where the End User's
+SPs must remove any entries which they have published which are no longer valid (e.g. where the identifier is invalid or where the End User's
 identifier is no longer 'active' or 'registered') from the Peppol Directory within 30 days of identifying the invalid entry.
-
----
-
-## Migration Plan
-
-| Guidance Notes         | Before<br>01/07/2022 | After<br>01/07/2022 | After<br>01/01/2023 |
-|------------------------|----------------------|----------------------|----------------------|
-| 04 Know Your Customer<br>Guidance Note | Mandatory              | Mandatory              | Phased Out            |
-| 09 Peppol Directory<br>Guidance Note   | Optional               | Optional               | Mandatory             |
 
 ---
 
@@ -174,7 +165,7 @@ identifier is no longer 'active' or 'registered') from the Peppol Directory with
 | Version | Date         | Change Description   |
 |---------|--------------|----------------------|
 | 1.0     | 1 April 2022 | Initial published version |
-| 1.1     | 21 December 2026 | Updated links and removed reference to PASR |
+| 1.1     | 21 December 2026 | Updated links, removed reference to PASRs and archived Guidance Notes and minor editorial changes. |
 
 [^1]: [An Introduction to the Global Location Number (GLN)
     (gs1us.org)](https://documents.gs1us.org/adobe/assets/deliver/urn:aaid:aem:6da772bc-cb0a-4c32-80d0-7b2b4c78bfdc/An-Introduction-to-Global-Location-Number-GLN.pdf)
