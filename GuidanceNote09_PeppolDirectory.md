@@ -37,7 +37,7 @@ This guidance note should be read in conjunction with [*Guidance Note 10 End Use
 
 ### Background
 
-Analysis of Australian and New Zealand entries in the Peppol Directory, has found data quality issues including invalid identifiers, cancelled identifiers, missing fields, and entries that do not correspond with central registries. This undermines confidence in, and reduces the reliability and usefulness of, the Peppol Directory. Therefore, guidance has been developed to support the accuracy of Australian and New Zealand data in the Peppol Directory. 
+Analysis of Australian and New Zealand entries in the Peppol Directory, has found data quality issues including invalid identifiers, cancelled identifiers, missing fields, and entries that do not correspond with central registries. This undermines confidence in, and reduces the reliability and usefulness of, the Peppol Directory.
 
 ---
 
@@ -165,7 +165,7 @@ identifier is no longer 'active' or 'registered') from the Peppol Directory with
 | Version | Date         | Change Description   |
 |---------|--------------|----------------------|
 | 1.0     | 1 April 2022 | Initial published version |
-| 1.1     | 21 December 2026 | Updated links, removed reference to PASRs and archived Guidance Notes and minor editorial changes. |
+| 1.1     | 21 December 2026 | Updated references to Peppol Internal Regulations and links, removed references to PASRs and archived Guidance Notes and minor editorial changes. |
 
 [^1]: [An Introduction to the Global Location Number (GLN)
     (gs1us.org)](https://documents.gs1us.org/adobe/assets/deliver/urn:aaid:aem:6da772bc-cb0a-4c32-80d0-7b2b4c78bfdc/An-Introduction-to-Global-Location-Number-GLN.pdf)
