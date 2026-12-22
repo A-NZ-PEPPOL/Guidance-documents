@@ -28,7 +28,7 @@ title: "GN10: End User Identification"
 
 This guidance note provides instructions on how Service Providers who
 provide Access Point (AP) and Service Metadata Publisher (SMP) services
-in Australia and New Zealand, can meet the requirements of End User
+in Australia and New Zealand can meet the requirements of End User
 Identification in the Peppol environment.
 
 Reliability in the identity of end-users provides confidence and trust
@@ -153,7 +153,7 @@ Network to the End User.
 
 <ins>3- Collect and verify End User information</ins>
 
-Before obtaining access to the Peppol Network, SPs must collect and verify End User information as follows:
+Before providing access to the Peppol Network, SPs must collect and verify End User information as follows:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; i.  Legal Identifier (**Mandatory**)
 
@@ -168,7 +168,7 @@ Before obtaining access to the Peppol Network, SPs must collect and verify End U
 
 | **Identifier** | **Requirement**                                                                 |
 |----------------|----------------------------------------------------------------------------------|
-| ABN:           | SPs must ensure that the name of the End User matches one of the names (entity name, business name, or trading name[^2]) associated with the entity on the ABR.<br><br>Where there is a mismatch, the End User should be contacted and asked to update their details (with the Service Provider, [ABR](https://www.abr.gov.au/business-super-funds-charities/updating-or-cancelling-your-abn/update-your-abn-details), or both) to ensure the name matches before registering / updating their details in the Peppol Directory. The End User may choose which of their names they want to use in the Peppol Directory.<br><br>Note, minor deviations (e.g. spaces, case, abbreviations etc.) may be accepted at the discretion of the Service Provider. |
+| ABN:           | SPs must ensure that the name of the End User matches one of the names (entity name, business name, or trading name) associated with the entity on the ABR.<br><br>Where there is a mismatch, the End User should be contacted and asked to update their details (with the Service Provider, [ABR](https://www.abr.gov.au/business-super-funds-charities/updating-or-cancelling-your-abn/update-your-abn-details), or both) to ensure the name matches before registering / updating their details in the Peppol Directory. The End User may choose which of their names they want to use in the Peppol Directory.<br><br>Note, minor deviations (e.g. spaces, case, abbreviations etc.) may be accepted at the discretion of the Service Provider. |
 | NZBN:          | Service Providers must ensure that the name of the End User matches a name (trading name or legal business name) listed on the NZBNR prior to adding a new entry into the Peppol Directory.<br><br>If there is a mismatch, the End User should be contacted and asked to update their details (with the Service Provider, [NZBNR](https://www.nzbn.govt.nz/manage-your-nzbn/), or both) to ensure the name matches before registering / updating their details in the Peppol Directory. The End User may choose which of their names they want to use in the Peppol Directory.<br><br>Note, minor deviations (e.g. spaces, case, minor abbreviations etc.) may be accepted at the discretion of the Service Provider. |
 
 
@@ -216,17 +216,6 @@ SPs must ensure that items under *Collect and verify End User information* are r
 
 ---
 
-### Migration Plan
-
-| Guidance Notes                            | Before 01/07/2022 | After 01/07/2022 | After 01/01/2023 |
-|------------------------------------------|-------------------|------------------|------------------|
-| 04 Know your customer guidance note      | Mandatory         | Mandatory        | Phased out       |
-| 05 ABN Validation guidance note          | Mandatory         | Mandatory        | Phased out       |
-| 06 NZBN Validation guidance note         | Mandatory         | Mandatory        | Phased out       |
-| 10 End User Identification guidance note | Optional          | Optional         | Mandatory        |
-
----
-
 ## Further information
 
 Whilst most SPs won't be governed by these documents or guidelines, they
@@ -234,7 +223,7 @@ may provide useful information on best practice.
 
 - [Australia --
   AUSTRAC](https://www.austrac.gov.au/news-and-media/article/know-your-customer-getting-customer-due-diligence-right)
-  (Customer identification: Know your customer (KYC): getting customer due diligence right
+  (Customer identification: Know your customer (KYC): getting customer due diligence right)
 
 - [Australia -- Australian Taxation
   Office](https://www.ato.gov.au/tax-and-super-professionals/for-tax-professionals/your-practice/tax-and-bas-agents/agent-client-verification-methods)
@@ -244,8 +233,7 @@ may provide useful information on best practice.
   Board](https://www.tpb.gov.au/tpb-practice-note-tpbpn-52022-proof-identity-requirements-client-verification)
   (Proof of identity requirements for client verification for tax practitioners)
 
-- [New Zealand -- Financial Markets
-  Authority](https://www.fma.govt.nz/news/all-releases/media-releases/identity-verification-code-of-practice/)
+- [New Zealand -- Financial Markets Authority](https://www.fma.govt.nz/compliance/guidance-library/identity-verification-code-of-practice/)
   (Identity Verification Code of Practice for reporting entities under
   the New Zealand *Anti-Money Laundering and Countering Financing of Terrorism Act 2009*)
 
@@ -260,13 +248,9 @@ may provide useful information on best practice.
 | Version | Date          | Change                  |
 |---------|---------------|--------------------------|
 | 1.0     | 10 June 2022  | Initial published version |
-| 1.1     | 21 December 2026 | Updated links and removed reference to earlier phased out guidance notes |
+| 1.1     | 21 December 2026 | Updated links, removed references to archived guidance notes and minor editorial changes. |
 
 ---
 
 [^1]: [An Introduction to the Global Location Number (GLN)
     (gs1us.org)](https://documents.gs1us.org/adobe/assets/deliver/urn:aaid:aem:6da772bc-cb0a-4c32-80d0-7b2b4c78bfdc/An-Introduction-to-Global-Location-Number-GLN.pdf)
-
-[^2]: Note: From 1 November 2023, ABN Lookup will [not display trading
-    names](https://abr.business.gov.au/FAQ/Names) and will only display
-    registered business names.
